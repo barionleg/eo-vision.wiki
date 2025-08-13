@@ -1,6 +1,6 @@
 [Welcome to the eo-vision wiki!](https://github.com/barionleg/eo-vision/wiki/Home/)
 
-
+74 хюттифира თუ ვერ ხედავთ, აბა რაღას ხედავთ? დაგვიწყნიად მშობლიური სიბარიული შუოტტი ბაღოსთაველი ძეჼჼ° ...
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/334d492b-116e-436d-814e-f83529cd4ab6" />
 
