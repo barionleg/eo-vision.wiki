@@ -26,8 +26,10 @@ oh но ДвАРгинАЛ ФЁДÖРовокЛиннიкА enad ძialectes
 
 <img width="791" height="829" alt="bg" src="https://github.com/user-attachments/assets/355d0d07-1d87-4ebc-8227-01fb729358f9" />
 
+___
+___
 
-good idea; but need fixies :::
+good idea but synthesis of old & new computers & ordinators need own Synthesator like me as my grandparants isometric bild; but need fixies :::
 
 ხილვის დეფექტიანი პაციენტის ხედვის სიმულირება მოდელირება, მისი ახლობლებისათვით, ვითარც შეიცნონ ექიმთა, вРАЧ, LÄCKARE, dr. Docktor Aibolem მადლი ...
 
