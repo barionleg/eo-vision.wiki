@@ -18,13 +18,20 @@ Normal sight ($'i©ht)  (.html)
 
 https://barionleg.github.io/eo-vision/cataract.html
 
-moHochromatic sight   (.html)
+[Trichro](https://en.wikipedia.org/wiki/Trichromacy)matic sight   (.html)
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/798ca3c4-b3b7-40cc-a3f8-092bbc9dd0e1" />
+
+
+moHo[chro](https://en.wikipedia.org/wiki/Monochromacy)matic sight   (.html)
 
 like N'i'g'Hт Д'вuзµОн
 
 <img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/b22e7046-a796-4f94-ada5-9222b521ee5e" />
 
-Deuteranopic sight  (.html)
+
+
+Deuter[ano](https://ru.wikipedia.org/wiki/Дальтонизм)pic sight  (.html)
 
 <img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/3b5b19b3-02db-4e7c-bb9d-55bf42168a4d" />
 
