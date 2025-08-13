@@ -1,5 +1,10 @@
 [Welcome to the eo-vision wiki!](https://github.com/barionleg/eo-vision/wiki/Home/)
 
+
+
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/334d492b-116e-436d-814e-f83529cd4ab6" />
+
+
 https://barionleg.github.io/eo-vision/index.html
 
 https://barionleg.github.io/eo-vision/home.html
@@ -69,6 +74,10 @@ good idea but synthesis of old & new computers & ordinators need own Synthesator
  ეხლა არ მცალია ჯიგარ ... 
 
 მერმე გაამიარეთ შესაკეთებელი პაციენტით ... ჩვენთან გენეტიკური მკურნალობაა გენეტიკური კავშრის დონეზე, რაც შემდეგ თაობებში გამოვლინდება ... მეტწილად ...
+
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e28d4a17-e2ed-4ed3-bdeb-787747da039e" />
+
+არდამიწყოდ ნივიჟუობანაო ... და ნურც ჩემს ხედვას ანუ визионЭРu შეჭამთ ... ერთად ისხედით სუფრასთან და ბარდაველიძე სულ გვერდში გყავდეთ მისი კამპანიების დაარსებისასო ... არა და მერე არ გაგიტყდეთო ...
 
 ჰეპატიტ ც  ციმუნიტეტი მმ ...
 
