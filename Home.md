@@ -77,6 +77,8 @@ good idea but synthesis of old & new computers & ordinators need own Synthesator
 
 <img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/e28d4a17-e2ed-4ed3-bdeb-787747da039e" />
 
+wავგულიძე გიჭამსო? თუ რა?
+
 არდამიწყოდ ნივიჟუობანაო ... და ნურც ჩემს ხედვას ანუ визионЭРu შეჭამთ ... ერთად ისხედით სუფრასთან და ბარდაველიძე სულ გვერდში გყავდეთ მისი კამპანიების დაარსებისასო ... არა და მერე არ გაგიტყდეთო ...
 
 ჰეპატიტ ც  ციმუნიტეტი მმ ...
