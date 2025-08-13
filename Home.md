@@ -6,7 +6,27 @@ https://barionleg.github.io/eo-vision/home.html
 
 https://barionleg.github.io/eo-vision/Chrome%20Extension/Vision/popup.html
 
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/ffd4b646-93b7-487a-80bd-579c98ebac74" />
+
+
 https://barionleg.github.io/eo-vision/cataract.html
+
+<img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/b22e7046-a796-4f94-ada5-9222b521ee5e" />
+
+Deuteranopic sight  (.html)
+
+<img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/3b5b19b3-02db-4e7c-bb9d-55bf42168a4d" />
+
+Protanopic sight  (.html)
+
+
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/0476d21f-2fcc-469f-a746-d771e294462b" />
+
+Tritanopic sight (.html)
+
+
+<img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/628a4572-b83b-457c-a2e5-2a053da1cf2e" />
+
 
 A_Ppli_Ad_|_bÅ
 
