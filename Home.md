@@ -18,8 +18,9 @@ Normal sight ($'i©ht)  (.html)
 
 https://barionleg.github.io/eo-vision/cataract.html
 
-Monochromatic sight   (.html)
+moHochromatic sight   (.html)
 
+like N'i'g'Hт Д'вuзµОн
 
 <img width="640" height="427" alt="image" src="https://github.com/user-attachments/assets/b22e7046-a796-4f94-ada5-9222b521ee5e" />
 
