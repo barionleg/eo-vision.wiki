@@ -1,6 +1,12 @@
 [Welcome to the eo-vision wiki!](https://github.com/barionleg/eo-vision/wiki/Home/)
 
+https://barionleg.github.io/eo-vision/index.html
 
+https://barionleg.github.io/eo-vision/home.html
+
+https://barionleg.github.io/eo-vision/Chrome%20Extension/Vision/popup.html
+
+https://barionleg.github.io/eo-vision/cataract.html
 
 A_Ppli_Ad_|_bÅ
 
