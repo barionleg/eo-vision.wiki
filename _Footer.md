@@ -1,3 +1,3 @@
 [YOBPLAYDBLOg%C3%98_cleeaan_eyed_dbrhained](https://raw.githubusercontent.com/barionleg/eo-vision/refs/heads/main/assets/YOBPLAYDBLOg%C3%98_cleeaan_eyed_dbrhained.png)
 
-<img width="1048" height="1032" alt="image" src="https://github.com/user-attachments/assets/2163cd2d-0704-4c85-8b0a-583fca7a3c10" />
+<img width="848" height="832" alt="image" src="https://github.com/user-attachments/assets/2163cd2d-0704-4c85-8b0a-583fca7a3c10" />
